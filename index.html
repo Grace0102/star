@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星座每日运势</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔮 星座每日运势</h1>
+            <p>每日星座运势查询</p>
+        </header>
+        
+        <main>
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="zodiac-select">选择星座：</label>
+                    <div class="zodiac-grid" id="zodiac-grid">
+                        <button type="button" class="zodiac-button" data-value="白羊座">白羊座</button>
+                        <button type="button" class="zodiac-button" data-value="金牛座">金牛座</button>
+                        <button type="button" class="zodiac-button" data-value="双子座">双子座</button>
+                        <button type="button" class="zodiac-button" data-value="巨蟹座">巨蟹座</button>
+                        <button type="button" class="zodiac-button" data-value="狮子座">狮子座</button>
+                        <button type="button" class="zodiac-button" data-value="处女座">处女座</button>
+                        <button type="button" class="zodiac-button" data-value="天秤座">天秤座</button>
+                        <button type="button" class="zodiac-button" data-value="天蝎座">天蝎座</button>
+                        <button type="button" class="zodiac-button" data-value="射手座">射手座</button>
+                        <button type="button" class="zodiac-button" data-value="摩羯座">摩羯座</button>
+                        <button type="button" class="zodiac-button" data-value="水瓶座">水瓶座</button>
+                        <button type="button" class="zodiac-button" data-value="双鱼座">双鱼座</button>
+                    </div>
+                    <input type="hidden" id="zodiac-input" value="">
+                </div>
+                
+                <button id="get-fortune" class="btn-primary">获取今日运势</button>
+            </div>
+            
+            <div id="fortune-result" class="result-section hidden">
+                <div class="fortune-card">
+                    <div class="card-header">
+                        <h2 id="zodiac-name">白羊座运势</h2>
+                        <span id="fortune-date">2025-01-01</span>
+                    </div>
+                    <div class="overall-rating">
+                        <p>整体运势：<span id="overall-stars">★★★★☆</span></p>
+                        <p id="overall-desc">今日能量充沛，适合主动出击，但需注意避免冲动决策</p>
+                    </div>
+                    <div class="fortune-details">
+                        <div class="detail-item">
+                            <h4>爱情运</h4>
+                            <p id="love-fortune">情感和谐，适合深入交流</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>事业运</h4>
+                            <p id="career-fortune">职场运势上升，适合展现能力</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>财运</h4>
+                            <p id="wealth-fortune">财运不错，可适当投资</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>健康运</h4>
+                            <p id="health-fortune">身体状态不错，继续保持</p>
+                        </div>
+                    </div>
+                    <div class="lucky-info">
+                        <p>幸运颜色：<span id="lucky-color">红色</span></p>
+                        <p>幸运数字：<span id="lucky-number">7</span></p>
+                    </div>
+                    <div class="advice-info">
+                        <p>宜：<span id="do-advice">适合主动出击, 适合开展新项目</span></p>
+                        <p>忌：<span id="avoid-advice">避免冲动消费, 避免与人争执</span></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2025 星座运势 - 每日星座运势查询</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
